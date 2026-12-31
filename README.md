@@ -1,8 +1,10 @@
 # SKNNR
 
+![SKNNR concept animation: a floor plan loads, a tester walks it while four phones log signal, a coverage heatmap appears, and results export to iBwave, Wavebi and PDF](docs/assets/sknnr-highlights.gif)
+
 SKNNR turns one to four ordinary Android phones into an indoor cellular walk-test kit. Load a floor plan, walk the building, and leave with a heatmap, an iBwave-ready CSV, a Wavebi project file and a PDF report.
 
-**Status:** planning. This repository holds the specification; there is no app code yet. The next step is the feasibility phase.
+**Status:** planning. The animation above is a concept with simulated data, not a recording of the app. This repository holds the specification; there is no app code yet. The next step is the feasibility phase.
 
 ## Version 1
 
